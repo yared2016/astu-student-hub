@@ -1,60 +1,74 @@
-# React Bootcamp Directory App
+# ASTU Student Hub
 
-A responsive student directory built with React and Vite. The application displays bootcamp student information and allows users to search students by name or course.
+A student directory developed during the ASTU Community Development Bootcamp using React.
+
+The project brings bootcamp students together in one place, making it easy to explore student profiles and find people by name or specialization.
+
+## Live Demo
+
+Visit the application:
+
+https://yared2016.github.io/astu-student-hub/
 
 ## Features
 
-- Reusable React components: Header, SearchBar, StudentCard, and StudentList.
-- Student information displayed using props.
-- React `useState` for managing student data and search input.
+- Responsive student directory.
+- Reusable React components.
+- Student profiles with personal information.
 - Live search by student name or course.
-- Dynamic student rendering using JavaScript `map()`.
-- Responsive layout for desktop and mobile devices.
-- Empty-state message when no students match the search.
+- Dynamic rendering using JavaScript map().
+- React useState for state management.
+- Clean and responsive interface.
 
 ## Technologies Used
 
 - React
 - JavaScript
-- HTML
-- CSS
+- HTML5
+- CSS3
 - Vite
-
-## Run Locally
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Create a production build:
-
-```bash
-npm run build
-```
 
 ## Project Structure
 
-```text
 src/
-├── components/
-│   ├── Header.jsx
-│   ├── SearchBar.jsx
-│   ├── StudentCard.jsx
-│   └── StudentList.jsx
-├── App.jsx
-├── App.css
-├── index.css
-└── main.jsx
-```
+components/
+Header.jsx
+SearchBar.jsx
+StudentCard.jsx
+StudentList.jsx
+App.jsx
+App.css
+index.css
+main.jsx
 
-## Project Purpose
+## Getting Started
 
-This project demonstrates React fundamentals, including JSX, reusable components, props, state management, event handling, and dynamic rendering.
+Clone the repository:
+
+git clone https://github.com/yared2016/astu-student-hub.git
+
+Navigate into the project:
+
+cd astu-student-hub
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+## Production Build
+
+npm run build
+
+## Author
+
+Developed as part of the ASTU Community Development Bootcamp.
+
+GitHub: https://github.com/yared2016
+
+---
+
+Built with React and a passion for learning.
